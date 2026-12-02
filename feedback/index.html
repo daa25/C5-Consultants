@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0b0d10">
+<title>Share Your Feedback | C5 Consultants, LLC</title>
+<meta name="description" content="Tell C5 Consultants about your experience. Choose private feedback or leave a public Google review when available.">
+<link rel="canonical" href="https://www.c5tampasecurity.com/feedback/">
+<meta property="og:title" content="Share Your Feedback | C5 Consultants, LLC">
+<meta property="og:description" content="Tell C5 Consultants about your experience. Choose private feedback or leave a public Google review when available.">
+<meta property="og:url" content="https://www.c5tampasecurity.com/feedback/">
+<link rel="icon" href="../assets/official-c5-logo.svg?v=3" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../logo-fix.css">
+<link rel="stylesheet" href="../client-services.css">
+<script defer src="../client-links.js"></script>
+<script defer src="../client-services.js"></script>
+</head>
+<body class="client-page">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header client-header">
+  <a class="brand" href="../" aria-label="C5 Consultants home"><img src="../assets/official-c5-logo.svg?v=3" alt="Official C5 Security logo"><span><strong>C5 Consultants, LLC</strong><small>Professional Security &amp; Protection</small></span></a>
+  <a class="client-home" href="../">Back to website</a>
+</header>
+<main id="main" tabindex="-1" class="client-shell container">
+  <section class="client-intro" aria-labelledby="page-title">
+    <p class="eyebrow dark">Client feedback</p>
+    <h1 id="page-title">How did we do?</h1>
+    <p>Your feedback helps us improve. You can leave an honest public review or send a note directly to our team.</p>
+  </section>
+  <div class="client-grid">
+    <section class="client-card" aria-labelledby="public-title">
+      <h2 id="public-title">Public Google review</h2>
+      <p>Share your experience on Google. Positive and critical reviews are equally welcome.</p>
+      <a class="btn dark-btn client-action" id="google-review" rel="noreferrer noopener" hidden>Leave a Google review</a>
+      <p class="client-note" id="google-review-status">Our Google review link is not available yet.</p>
+    </section>
+    <section class="client-card" aria-labelledby="private-title">
+      <h2 id="private-title">Private feedback</h2>
+      <p>Choose a response and add a note if you’d like. This opens a draft in your email app; nothing is sent until you send it.</p>
+      <form id="private-feedback" hidden>
+        <fieldset>
+          <legend>How was your experience? <span>(optional)</span></legend>
+          <div class="client-choices">
+            <label><input type="radio" name="rating" value="positive"><span><span aria-hidden="true">👍</span> Good</span></label>
+            <label><input type="radio" name="rating" value="negative"><span><span aria-hidden="true">👎</span> Could be better</span></label>
+          </div>
+        </fieldset>
+        <label for="feedback-note">Anything else? <span>(optional)</span></label>
+        <textarea id="feedback-note" name="note" maxlength="600" rows="4" aria-describedby="feedback-privacy"></textarea>
+        <p class="client-note" id="feedback-privacy">Leave out payment information, security procedures and other sensitive details.</p>
+        <button class="btn dark-btn client-action" type="submit">Open email draft</button>
+        <p class="client-note" id="feedback-status" role="status"></p>
+      </form>
+      <a class="client-fallback" href="mailto:admin@c5tampasecurity.com?subject=C5%20client%20feedback">Email the team directly</a>
+    </section>
+  </div>
+</main>
+<footer class="client-footer"><div class="container"><small>C5 Consultants, LLC · Tampa Bay, Florida</small></div></footer>
+</body>
+</html>
