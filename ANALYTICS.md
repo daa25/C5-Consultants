@@ -16,7 +16,6 @@ C5's website already sits behind Cloudflare. The site now routes high-value acti
 | Church appointment request | /track-church-appointment.html |
 | Event Security phone call | /track-call-event.html |
 | Event Security email | /track-email-event.html |
-| Pay Invoice button | /track-pay-invoice.html |
 
 The normal landing pages remain:
 - / — main website
